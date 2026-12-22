@@ -16,3 +16,7 @@ venv/
 
 # IDE files
 .vscode/
+
+/vendor/
+/uploads/papers/
+/uploads/profile_images/
